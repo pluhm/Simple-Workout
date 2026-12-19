@@ -2,7 +2,7 @@
 // The app works fully offline after the first visit. Bump CACHE when shipping changes
 // that must reach installed copies immediately (otherwise they update on the next launch).
 
-const CACHE = 'overload-v2';
+const CACHE = 'simple-workout-v2';
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest', 'css/styles.css',
   'js/app.js', 'js/data/routine.js',

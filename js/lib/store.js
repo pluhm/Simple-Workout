@@ -5,7 +5,7 @@
 // never crash the app — bad rows are dropped, not trusted.
 
 export const SCHEMA_VERSION = 1;
-export const DEFAULT_KEY = 'overload:v1';
+export const DEFAULT_KEY = 'simple-workout:v1';
 
 const LB_PER_KG = 2.20462262;
 
@@ -24,7 +24,7 @@ const isISO = (s) => typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s);
 
 /** Validate untrusted input and return a clean state (or throw if it is unusable). */
 export function normalizeState(raw) {
-  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) throw new Error('Not an Overload backup');
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) throw new Error('Not a Simple Workout backup');
   const state = emptyState();
   state.settings.unit = raw.settings?.unit === 'kg' ? 'kg' : 'lb';
 

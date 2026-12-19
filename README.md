@@ -1,10 +1,10 @@
-# Overload — Progressive-Overload Workout Tracker
+# Simple Workout — Progressive-Overload Workout Tracker
 
 An offline-first, installable web app for logging lifts at the gym. Built for one-handed use on a phone: big tap targets, dark theme, and everything saves the instant you tap a set.
 
 **Zero runtime dependencies. No build step. No backend.** Plain ES modules, hand-written SVG charts, `localStorage`, and a service worker.
 
-> **Live demo:** `https://pluhm.github.io/simple-workout/?demo` — opens a sandbox pre-filled with ten weeks of sample training.
+> **Live demo:** `https://pluhm.github.io/Simple-Workout/?demo` — opens a sandbox pre-filled with ten weeks of sample training.
 
 <p align="center">
   <img src="docs/screenshots/workout.png" width="230" alt="Workout screen with muscle map">
@@ -44,8 +44,8 @@ Chest, back and shoulders are each trained twice a week; arms get direct work on
 ## Run it
 
 ```bash
-git clone https://github.com/pluhm/simple-workout.git
-cd simple-workout
+git clone https://github.com/pluhm/Simple-Workout.git
+cd Simple-Workout
 npm start            # http://localhost:5173   (add ?demo for sample data)
 npm test             # unit tests, Node's built-in runner — no installs needed
 ```

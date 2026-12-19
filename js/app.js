@@ -21,7 +21,7 @@ const TABS = {
 
 // ?demo opens a separate, auto-filled sandbox so reviewers can explore without touching real data.
 const isDemo = new URLSearchParams(location.search).has('demo');
-const store = createStore({ key: isDemo ? 'overload:demo' : 'overload:v1' });
+const store = createStore({ key: isDemo ? 'simple-workout:demo' : 'simple-workout:v1' });
 const today = toISO();
 if (isDemo) store.replaceAll(generateDemo({ today, unit: store.unit }));
 
@@ -98,7 +98,7 @@ function renderSettings() {
       </div>
     </div>
     <button type="button" class="btn primary wide" data-act="set:close">Done</button>
-    <p class="muted small center about">Overload · open source · v1.0</p>`;
+    <p class="muted small center about">Simple Workout · open source · v1.0</p>`;
 }
 
 const invalidate = () => { app.ui.draftKey = null; app.ui.bwValue = null; };
@@ -121,7 +121,7 @@ const appActions = {
     const blob = new Blob([store.exportJSON()], { type: 'application/json' });
     const link = document.createElement('a');
     link.href = URL.createObjectURL(blob);
-    link.download = `overload-backup-${today}.json`;
+    link.download = `simple-workout-backup-${today}.json`;
     document.body.append(link);
     link.click();
     link.remove();
@@ -181,7 +181,7 @@ $('#file').addEventListener('change', async (e) => {
     app.render();
     app.toast('Backup restored');
   } catch {
-    app.toast('That file isn’t an Overload backup');
+    app.toast('That file isn’t a Simple Workout backup');
   }
 });
 

@@ -1,6 +1,6 @@
 {
-  "name": "Overload — Workout Log",
-  "short_name": "Overload",
+  "name": "Simple Workout",
+  "short_name": "Workout",
   "description": "Log sets, beat last session, spot PRs and chart every lift.",
   "start_url": "./",
   "scope": "./",

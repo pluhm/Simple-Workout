@@ -39,7 +39,7 @@ test('upsert replaces by id; delete removes; bodyweight is one entry per day', (
 
 test('corrupt storage degrades to an empty store instead of throwing', () => {
   const storage = memory();
-  storage.setItem('overload:v1', '{not json');
+  storage.setItem('simple-workout:v1', '{not json');
   assert.ok(createStore({ storage }).isEmpty());
 });
 

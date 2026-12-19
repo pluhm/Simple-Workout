@@ -26,4 +26,4 @@ createServer(async (req, res) => {
     res.writeHead(404, { 'Content-Type': 'text/plain' });
     res.end('Not found');
   }
-}).listen(port, () => console.log(`Overload running at http://localhost:${port}  (add ?demo to see sample data)`));
+}).listen(port, () => console.log(`Simple Workout running at http://localhost:${port}  (add ?demo to see sample data)`));
