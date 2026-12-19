@@ -1,0 +1,13 @@
+{
+  "name": "overload",
+  "version": "1.0.0",
+  "description": "Overload — a progressive-overload workout tracker. Offline-first, installable PWA with zero runtime dependencies.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" }
+}
