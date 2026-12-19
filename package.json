@@ -1,7 +1,7 @@
 {
   "name": "simple-workout",
   "version": "1.0.0",
-  "description": "Simple Workout — a progressive-overload workout tracker. Offline-first, installable PWA with zero runtime dependencies.",
+  "description": "Simple Workout — a workout tracker. Offline-first, installable PWA with zero runtime dependencies.",
   "type": "module",
   "private": true,
   "license": "MIT",
