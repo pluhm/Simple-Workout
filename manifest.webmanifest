@@ -1,0 +1,17 @@
+{
+  "name": "Overload — Workout Log",
+  "short_name": "Overload",
+  "description": "Log sets, beat last session, spot PRs and chart every lift.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d0e0b",
+  "theme_color": "#0d0e0b",
+  "categories": ["fitness", "health", "sports"],
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
